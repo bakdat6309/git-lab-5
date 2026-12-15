@@ -9,3 +9,5 @@
 ### GitHub-та тексеру
 
 Екі тармақты тексеру үшін: `git ls-remote --heads origin master new-branch`.
+
+Тек жаңа коммиттерді көру үшін: `git log --oneline origin/master..origin/new-branch`.
